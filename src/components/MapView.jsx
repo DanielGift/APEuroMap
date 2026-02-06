@@ -140,8 +140,8 @@ function MapView() {
         maxBounds={[[-10, -30], [75, 60]]}
       >
         <TileLayer
-          attribution='&copy; Stadia Maps'
-          url="https://tiles.stadiamaps.com/tiles/stamen_terrain_background/{z}/{x}/{y}{r}.png"
+          attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+          url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
         />
         
         {showBorders && borders && (
