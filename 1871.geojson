@@ -1,0 +1,992 @@
+{
+  "type": "FeatureCollection",
+  "name": "Europe 1871 - German Unification",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "German Empire",
+        "type": "empire",
+        "ruler": "Wilhelm I (Hohenzollern)",
+        "capital": "Berlin",
+        "description": "Just unified. Bismarck as Chancellor. Gained Alsace-Lorraine.",
+        "labelLat": 51.0,
+        "labelLng": 10.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.1,
+              50.1
+            ],
+            [
+              6.4,
+              49.5
+            ],
+            [
+              6.8,
+              49.2
+            ],
+            [
+              8.2,
+              48.97
+            ],
+            [
+              7.6,
+              47.55
+            ],
+            [
+              8.6,
+              47.58
+            ],
+            [
+              9.5,
+              47.54
+            ],
+            [
+              10.4,
+              47.0
+            ],
+            [
+              12.2,
+              47.72
+            ],
+            [
+              15.0,
+              49.0
+            ],
+            [
+              15.0,
+              51.0
+            ],
+            [
+              19.4,
+              54.4
+            ],
+            [
+              14.2,
+              53.9
+            ],
+            [
+              9.5,
+              54.8
+            ],
+            [
+              7.2,
+              53.3
+            ],
+            [
+              6.8,
+              51.8
+            ],
+            [
+              6.1,
+              50.1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "France",
+        "type": "republic",
+        "ruler": "Adolphe Thiers (President)",
+        "capital": "Paris",
+        "description": "Third Republic. Lost Alsace-Lorraine.",
+        "labelLat": 46.5,
+        "labelLng": 2.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.8,
+              43.4
+            ],
+            [
+              -1.1,
+              46.0
+            ],
+            [
+              -2.5,
+              47.5
+            ],
+            [
+              -4.8,
+              48.7
+            ],
+            [
+              -1.2,
+              49.4
+            ],
+            [
+              2.5,
+              51.1
+            ],
+            [
+              4.0,
+              49.8
+            ],
+            [
+              6.0,
+              49.5
+            ],
+            [
+              7.6,
+              47.55
+            ],
+            [
+              6.0,
+              46.25
+            ],
+            [
+              7.0,
+              45.9
+            ],
+            [
+              6.6,
+              44.1
+            ],
+            [
+              7.7,
+              43.75
+            ],
+            [
+              6.2,
+              43.0
+            ],
+            [
+              3.0,
+              42.45
+            ],
+            [
+              -1.8,
+              43.4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Austria-Hungary",
+        "type": "empire",
+        "ruler": "Franz Joseph I (Habsburg)",
+        "capital": "Vienna/Budapest",
+        "description": "Dual Monarchy since 1867. Multi-ethnic empire.",
+        "labelLat": 47.5,
+        "labelLng": 17.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.4,
+              47.0
+            ],
+            [
+              12.2,
+              47.72
+            ],
+            [
+              15.0,
+              49.0
+            ],
+            [
+              22.5,
+              49.0
+            ],
+            [
+              26.2,
+              48.3
+            ],
+            [
+              26.5,
+              46.5
+            ],
+            [
+              29.5,
+              45.2
+            ],
+            [
+              22.5,
+              43.5
+            ],
+            [
+              19.0,
+              43.5
+            ],
+            [
+              16.5,
+              45.0
+            ],
+            [
+              13.8,
+              45.5
+            ],
+            [
+              12.5,
+              46.7
+            ],
+            [
+              10.4,
+              47.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Russia",
+        "type": "empire",
+        "ruler": "Alexander II",
+        "capital": "St. Petersburg",
+        "description": "Era of Great Reforms. Serfdom abolished 1861.",
+        "labelLat": 58.0,
+        "labelLng": 38.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              19.4,
+              54.4
+            ],
+            [
+              21.0,
+              56.5
+            ],
+            [
+              28.0,
+              59.5
+            ],
+            [
+              30.0,
+              70.0
+            ],
+            [
+              60.0,
+              55.0
+            ],
+            [
+              46.0,
+              48.5
+            ],
+            [
+              40.0,
+              43.5
+            ],
+            [
+              36.5,
+              45.2
+            ],
+            [
+              30.0,
+              45.5
+            ],
+            [
+              29.5,
+              45.2
+            ],
+            [
+              26.5,
+              46.5
+            ],
+            [
+              26.2,
+              48.3
+            ],
+            [
+              22.5,
+              49.0
+            ],
+            [
+              15.0,
+              51.0
+            ],
+            [
+              19.4,
+              54.4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "United Kingdom",
+        "type": "kingdom",
+        "ruler": "Victoria (Hanover)",
+        "capital": "London",
+        "description": "Height of Victorian era. Global empire.",
+        "labelLat": 54.0,
+        "labelLng": -2.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -5.7,
+              50.0
+            ],
+            [
+              -4.2,
+              50.35
+            ],
+            [
+              -2.5,
+              50.6
+            ],
+            [
+              0.0,
+              50.8
+            ],
+            [
+              1.8,
+              51.1
+            ],
+            [
+              1.5,
+              51.4
+            ],
+            [
+              0.5,
+              52.5
+            ],
+            [
+              0.0,
+              53.5
+            ],
+            [
+              -0.7,
+              54.5
+            ],
+            [
+              -2.0,
+              55.8
+            ],
+            [
+              -4.3,
+              55.9
+            ],
+            [
+              -5.0,
+              55.3
+            ],
+            [
+              -5.0,
+              54.0
+            ],
+            [
+              -3.0,
+              53.5
+            ],
+            [
+              -4.5,
+              52.8
+            ],
+            [
+              -5.3,
+              51.9
+            ],
+            [
+              -5.7,
+              50.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Italy",
+        "type": "kingdom",
+        "ruler": "Victor Emmanuel II (Savoy)",
+        "capital": "Rome",
+        "description": "Unification complete with Rome (1870).",
+        "labelLat": 42.5,
+        "labelLng": 12.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.7,
+              43.75
+            ],
+            [
+              6.6,
+              44.1
+            ],
+            [
+              7.0,
+              45.9
+            ],
+            [
+              6.85,
+              47.45
+            ],
+            [
+              7.6,
+              47.55
+            ],
+            [
+              8.6,
+              47.58
+            ],
+            [
+              9.5,
+              47.54
+            ],
+            [
+              10.4,
+              47.0
+            ],
+            [
+              12.5,
+              46.7
+            ],
+            [
+              13.8,
+              45.5
+            ],
+            [
+              14.0,
+              42.5
+            ],
+            [
+              16.5,
+              39.0
+            ],
+            [
+              18.5,
+              40.2
+            ],
+            [
+              16.5,
+              38.5
+            ],
+            [
+              15.0,
+              37.5
+            ],
+            [
+              11.0,
+              37.5
+            ],
+            [
+              8.5,
+              39.5
+            ],
+            [
+              7.7,
+              43.75
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Spain",
+        "type": "kingdom",
+        "ruler": "Amadeo I",
+        "capital": "Madrid",
+        "description": "Political instability.",
+        "labelLat": 40.0,
+        "labelLng": -3.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -9.3,
+              42.95
+            ],
+            [
+              -7.0,
+              43.55
+            ],
+            [
+              -2.0,
+              43.32
+            ],
+            [
+              -1.8,
+              43.4
+            ],
+            [
+              3.0,
+              42.45
+            ],
+            [
+              3.2,
+              41.8
+            ],
+            [
+              1.5,
+              41.1
+            ],
+            [
+              0.5,
+              40.5
+            ],
+            [
+              0.0,
+              39.5
+            ],
+            [
+              -0.5,
+              38.5
+            ],
+            [
+              -1.0,
+              37.5
+            ],
+            [
+              -5.4,
+              36.15
+            ],
+            [
+              -7.4,
+              37.15
+            ],
+            [
+              -8.9,
+              38.4
+            ],
+            [
+              -9.5,
+              38.8
+            ],
+            [
+              -8.9,
+              40.4
+            ],
+            [
+              -8.7,
+              41.9
+            ],
+            [
+              -9.3,
+              42.95
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Portugal",
+        "type": "kingdom",
+        "ruler": "Lu\u00eds I",
+        "capital": "Lisbon",
+        "description": "Constitutional monarchy.",
+        "labelLat": 39.5,
+        "labelLng": -8.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -9.5,
+              37.0
+            ],
+            [
+              -7.4,
+              37.15
+            ],
+            [
+              -6.2,
+              38.0
+            ],
+            [
+              -7.0,
+              39.5
+            ],
+            [
+              -6.2,
+              41.6
+            ],
+            [
+              -7.6,
+              41.9
+            ],
+            [
+              -8.7,
+              41.9
+            ],
+            [
+              -8.9,
+              40.4
+            ],
+            [
+              -9.5,
+              38.8
+            ],
+            [
+              -9.5,
+              37.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ottoman Empire",
+        "type": "empire",
+        "ruler": "Abd\u00fclaziz",
+        "capital": "Constantinople",
+        "description": "Tanzimat reforms. Balkans restive.",
+        "labelLat": 41.0,
+        "labelLng": 28.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              19.0,
+              43.5
+            ],
+            [
+              22.5,
+              43.5
+            ],
+            [
+              27.0,
+              44.0
+            ],
+            [
+              29.0,
+              41.0
+            ],
+            [
+              36.0,
+              42.0
+            ],
+            [
+              42.0,
+              42.0
+            ],
+            [
+              44.0,
+              37.0
+            ],
+            [
+              28.0,
+              36.5
+            ],
+            [
+              21.0,
+              37.0
+            ],
+            [
+              20.0,
+              39.0
+            ],
+            [
+              19.0,
+              43.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Switzerland",
+        "type": "confederation",
+        "ruler": "Federal Council",
+        "capital": "Bern",
+        "description": "Neutral federal state.",
+        "labelLat": 46.8,
+        "labelLng": 8.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.0,
+              46.25
+            ],
+            [
+              6.85,
+              47.45
+            ],
+            [
+              7.6,
+              47.55
+            ],
+            [
+              8.6,
+              47.58
+            ],
+            [
+              9.5,
+              47.28
+            ],
+            [
+              10.4,
+              47.0
+            ],
+            [
+              10.0,
+              46.5
+            ],
+            [
+              9.0,
+              45.85
+            ],
+            [
+              7.0,
+              45.9
+            ],
+            [
+              6.0,
+              46.25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Netherlands",
+        "type": "kingdom",
+        "ruler": "William III",
+        "capital": "Amsterdam",
+        "description": "Constitutional monarchy.",
+        "labelLat": 52.3,
+        "labelLng": 5.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.4,
+              51.4
+            ],
+            [
+              3.9,
+              51.75
+            ],
+            [
+              4.7,
+              52.95
+            ],
+            [
+              5.5,
+              53.4
+            ],
+            [
+              6.8,
+              53.45
+            ],
+            [
+              7.2,
+              53.25
+            ],
+            [
+              6.8,
+              51.8
+            ],
+            [
+              5.8,
+              51.15
+            ],
+            [
+              3.4,
+              51.4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Belgium",
+        "type": "kingdom",
+        "ruler": "Leopold II",
+        "capital": "Brussels",
+        "description": "Industrial powerhouse.",
+        "labelLat": 50.8,
+        "labelLng": 4.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.5,
+              51.1
+            ],
+            [
+              3.4,
+              51.4
+            ],
+            [
+              5.8,
+              51.15
+            ],
+            [
+              6.1,
+              50.1
+            ],
+            [
+              6.0,
+              49.5
+            ],
+            [
+              4.0,
+              49.8
+            ],
+            [
+              2.5,
+              51.1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sweden-Norway",
+        "type": "kingdom",
+        "ruler": "Oscar II",
+        "capital": "Stockholm",
+        "description": "Personal union.",
+        "labelLat": 62.0,
+        "labelLng": 12.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.0,
+              58.5
+            ],
+            [
+              10.5,
+              59.0
+            ],
+            [
+              11.7,
+              59.0
+            ],
+            [
+              21.0,
+              59.1
+            ],
+            [
+              21.0,
+              65.0
+            ],
+            [
+              24.0,
+              68.65
+            ],
+            [
+              30.0,
+              70.0
+            ],
+            [
+              18.3,
+              68.35
+            ],
+            [
+              12.0,
+              65.0
+            ],
+            [
+              5.0,
+              59.0
+            ],
+            [
+              5.0,
+              58.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Denmark",
+        "type": "kingdom",
+        "ruler": "Christian IX",
+        "capital": "Copenhagen",
+        "description": "Lost Schleswig-Holstein 1864.",
+        "labelLat": 55.5,
+        "labelLng": 10.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.6,
+              54.9
+            ],
+            [
+              10.8,
+              54.75
+            ],
+            [
+              12.5,
+              55.3
+            ],
+            [
+              12.7,
+              56.0
+            ],
+            [
+              10.9,
+              57.5
+            ],
+            [
+              8.6,
+              57.1
+            ],
+            [
+              8.1,
+              55.6
+            ],
+            [
+              8.6,
+              54.9
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

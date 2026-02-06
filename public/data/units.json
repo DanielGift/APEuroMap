@@ -1,0 +1,473 @@
+[
+  {
+    "id": "unit3",
+    "number": 3,
+    "title": "Absolutism and Constitutionalism (1648-1715)",
+    "shortTitle": "Absolutism",
+    "yearRange": "1648-1715",
+    "startYear": 1648,
+    "introduction": "After the Peace of Westphalia, European states experimented with different forms of government. France under Louis XIV became the model of absolute monarchy, while England developed constitutional limits on royal power. This unit explores how different political systems emerged from similar crises.",
+    "events": [
+      {
+        "id": "westphalia-1648",
+        "title": "Peace of Westphalia",
+        "year": 1648,
+        "date": "October 24, 1648",
+        "lat": 51.9607,
+        "lng": 7.6261,
+        "type": "treaty",
+        "summary": [
+          "Ended the Thirty Years' War after 8 million deaths",
+          "Established the principle of state sovereignty",
+          "Weakened the Holy Roman Emperor's authority",
+          "Recognized Dutch independence and Swiss neutrality",
+          "Set the foundation for the modern state system"
+        ],
+        "question": {
+          "id": "westphalia-q",
+          "text": "The Peace of Westphalia established 'Westphalian sovereignty' - the idea that states are supreme within their borders. How might this principle both stabilize and destabilize Europe in the following centuries?",
+          "hint": "Consider how sovereignty could prevent intervention but also protect unjust rulers",
+          "type": "event"
+        }
+      },
+      {
+        "id": "fronde-1648",
+        "title": "The Fronde Begins",
+        "year": 1648,
+        "date": "August 1648",
+        "lat": 48.8566,
+        "lng": 2.3522,
+        "type": "revolution",
+        "summary": [
+          "French civil war against royal authority (1648-1653)",
+          "Nobles and Paris parlement challenged young Louis XIV",
+          "Young Louis witnessed chaos and nearly captured",
+          "Experience shaped his later absolutist policies",
+          "Crown ultimately victorious but deeply scarred"
+        ],
+        "question": {
+          "id": "fronde-q",
+          "text": "Louis XIV experienced the Fronde as a child and later moved his court to Versailles. Analyze how this personal trauma might have shaped his governing philosophy of 'L'état, c'est moi' ('I am the state').",
+          "hint": "Consider how childhood experiences shape adult behavior and political decisions",
+          "type": "event"
+        }
+      },
+      {
+        "id": "glorious-revolution-1688",
+        "title": "Glorious Revolution",
+        "year": 1688,
+        "date": "November 1688",
+        "lat": 51.5074,
+        "lng": -0.1278,
+        "type": "revolution",
+        "summary": [
+          "James II fled; William and Mary invited to rule",
+          "Bill of Rights (1689) limited royal power",
+          "Parliament gained control over taxation and army",
+          "Established constitutional monarchy model",
+          "Toleration Act granted limited religious freedom"
+        ],
+        "question": {
+          "id": "glorious-q",
+          "text": "Compare the outcomes of the Fronde in France (1648-1653) and the Glorious Revolution in England (1688). Both were conflicts between monarchy and other institutions. Why did one lead to absolutism and the other to constitutional government?",
+          "hint": "Consider differences in noble power, parliamentary traditions, religious factors, and timing",
+          "type": "event"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "u3-q1",
+        "text": "Louis XIV famously built Versailles to house the French nobility. Using both your knowledge and the map, explain how controlling the nobility geographically helped Louis achieve absolute power. What might have happened if nobles remained on their provincial estates?",
+        "hint": "Consider how physical presence affects political power and surveillance",
+        "suggestedYear": 1715
+      },
+      {
+        "id": "u3-q2",
+        "text": "England and the Dutch Republic both developed forms of representative government while France became absolutist. Looking at the map, what geographic factors might explain why maritime trading nations developed different political systems than large land-based kingdoms?",
+        "hint": "Consider how trade, naval power, and defensible borders affect state structure",
+        "suggestedYear": 1648
+      },
+      {
+        "id": "u3-q3",
+        "text": "The Peace of Westphalia weakened the Holy Roman Empire by giving its princes sovereignty. Predict how this decentralization of German lands might affect European politics over the next 200 years. What problems might arise from having hundreds of small German states?",
+        "hint": "Consider issues of national identity, military vulnerability, and economic development",
+        "suggestedYear": 1648
+      },
+      {
+        "id": "u3-q4",
+        "text": "Louis XIV's revocation of the Edict of Nantes (1685) caused 200,000+ Huguenots to flee France. Many went to Prussia, the Netherlands, and England. Analyze how this religious persecution might have both strengthened France's religious unity AND weakened its economic and military position.",
+        "hint": "Consider who the Huguenots were (merchants, artisans, soldiers) and where they went",
+        "suggestedYear": 1715
+      }
+    ]
+  },
+  {
+    "id": "unit5",
+    "number": 5,
+    "title": "Conflict, Crisis, and Reaction (1815-1848)",
+    "shortTitle": "Reaction Era",
+    "yearRange": "1815-1848",
+    "startYear": 1815,
+    "introduction": "The Congress of Vienna tried to restore the pre-revolutionary order, but the ideas of the French Revolution - nationalism, liberalism, and popular sovereignty - could not be contained. This period saw a constant tension between conservative forces and revolutionary movements, culminating in the Revolutions of 1848.",
+    "events": [
+      {
+        "id": "congress-vienna-1815",
+        "title": "Congress of Vienna Concludes",
+        "year": 1815,
+        "date": "June 9, 1815",
+        "lat": 48.2082,
+        "lng": 16.3738,
+        "type": "treaty",
+        "summary": [
+          "Redrew map of Europe after Napoleon's defeat",
+          "Based on 'legitimacy' (restoring old dynasties) and 'balance of power'",
+          "Created buffer states around France",
+          "Ignored nationalism - Poles, Italians, Germans divided",
+          "Established Concert of Europe for great power cooperation"
+        ],
+        "question": {
+          "id": "vienna-q",
+          "text": "The Congress of Vienna prioritized stability over national self-determination. Evaluate this decision: Was it wise to sacrifice the principle of nationalism for peace, knowing what you do about the next 100 years of European history?",
+          "hint": "Consider both the peace it achieved and the tensions it created",
+          "type": "event"
+        }
+      },
+      {
+        "id": "revolutions-1848",
+        "title": "Revolutions of 1848",
+        "year": 1848,
+        "date": "February-December 1848",
+        "lat": 48.2082,
+        "lng": 16.3738,
+        "type": "revolution",
+        "summary": [
+          "Spread from France across Europe in weeks",
+          "Called 'Spring of Nations' - nationalist and liberal demands",
+          "Metternich fled Vienna; French king abdicated",
+          "Most revolutions suppressed by end of 1849",
+          "But ideas survived and would triumph later"
+        ],
+        "question": {
+          "id": "rev1848-q",
+          "text": "The 1848 revolutions failed in the short term but succeeded in the long term. Marx called 1848 a 'turning point where history failed to turn.' Analyze what the revolutionaries got wrong tactically while getting right ideologically.",
+          "hint": "Consider divisions among revolutionaries, military realities, and lasting intellectual impact",
+          "type": "event"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "u5-q1",
+        "text": "Compare the Congress of Vienna's treatment of France in 1815 to the Treaty of Versailles's treatment of Germany in 1919. The Vienna settlement lasted nearly 100 years; the Versailles settlement lasted 20. Using both maps, analyze what made the 1815 settlement more durable.",
+        "hint": "Consider how defeated powers were integrated vs. punished",
+        "suggestedYear": 1815
+      },
+      {
+        "id": "u5-q2",
+        "text": "Metternich called nationalism 'a disease.' Looking at the 1815 map, identify at least three places where national groups were divided by the Congress of Vienna's borders. For each, predict what kind of problems this would cause.",
+        "hint": "Look at Poland, Italy, and the German states",
+        "suggestedYear": 1815
+      },
+      {
+        "id": "u5-q3",
+        "text": "The 1848 revolutions succeeded in France but failed in the Austrian Empire, German states, and Italy. Using the map, develop a hypothesis about why revolution succeeded in a unified nation-state but failed in multi-ethnic empires and fragmented regions.",
+        "hint": "Consider how national unity or division affects revolutionary coordination",
+        "suggestedYear": 1848
+      },
+      {
+        "id": "u5-q4",
+        "text": "Greece gained independence in 1832, Belgium in 1830, but Poland's 1830 uprising was crushed. Analyze what factors determined which nationalist movements succeeded and which failed in this period.",
+        "hint": "Consider great power interests, geography, and the strength of the occupying power",
+        "suggestedYear": 1848
+      }
+    ]
+  },
+  {
+    "id": "unit7",
+    "number": 7,
+    "title": "19th-Century Perspectives and Political Developments",
+    "shortTitle": "Nationalism & Unification",
+    "yearRange": "1848-1914",
+    "startYear": 1871,
+    "introduction": "The unification of Italy and Germany fundamentally transformed European politics. These new nation-states upset the balance of power that had existed since 1815 and created new rivalries that would eventually lead to World War I.",
+    "events": [
+      {
+        "id": "german-unification-1871",
+        "title": "German Empire Proclaimed",
+        "year": 1871,
+        "date": "January 18, 1871",
+        "lat": 48.8048,
+        "lng": 2.1204,
+        "type": "political",
+        "summary": [
+          "Proclaimed in Hall of Mirrors at Versailles - deliberate humiliation of France",
+          "Bismarck unified Germany through 'blood and iron'",
+          "Combined Prussian military with German nationalism",
+          "Excluded Austria - 'Kleindeutsch' (small German) solution",
+          "Instantly became Europe's strongest land power"
+        ],
+        "question": {
+          "id": "german-unification-q",
+          "text": "Bismarck unified Germany through three wars but then spent 20 years trying to preserve peace. Analyze this apparent contradiction. Why might a leader who used war so effectively then work so hard to prevent it?",
+          "hint": "Consider Germany's geographic position and what Bismarck feared most",
+          "type": "event"
+        }
+      },
+      {
+        "id": "sarajevo-1914",
+        "title": "Assassination of Archduke Franz Ferdinand",
+        "year": 1914,
+        "date": "June 28, 1914",
+        "lat": 43.8563,
+        "lng": 18.4131,
+        "type": "war",
+        "summary": [
+          "Serbian nationalist Gavrilo Princip killed Austrian heir",
+          "Austria-Hungary issued ultimatum to Serbia",
+          "Alliance system pulled all major powers into war",
+          "Russia mobilized to support Serbia",
+          "Within six weeks, most of Europe was at war"
+        ],
+        "question": {
+          "id": "sarajevo-q",
+          "text": "The assassination of one man triggered a war that killed 17 million. Analyze whether WWI was inevitable or contingent. Could different decisions in July 1914 have prevented the war, or were structural factors (alliance systems, nationalism, militarism) already making war unavoidable?",
+          "hint": "Consider both immediate decisions and underlying causes",
+          "type": "event"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "u7-q1",
+        "text": "Both Italy and Germany were unified by 1871, but through very different processes. Italy required foreign help (France) and popular uprising (Garibaldi). Germany was unified by Prussian military power. Analyze how these different paths to unification might shape the political culture of each new nation.",
+        "hint": "Consider how founding myths affect national identity",
+        "suggestedYear": 1871
+      },
+      {
+        "id": "u7-q2",
+        "text": "Looking at the 1914 map, identify the alliance systems (Triple Alliance vs. Triple Entente). Analyze how the alliance system that was designed to prevent war actually made a larger war more likely.",
+        "hint": "Consider how alliances turn local conflicts into general wars",
+        "suggestedYear": 1914
+      },
+      {
+        "id": "u7-q3",
+        "text": "The Balkans were called 'the powder keg of Europe.' Using the map, identify at least three overlapping claims or tensions in the Balkans. Explain why this region was particularly unstable.",
+        "hint": "Consider Ottoman decline, Austrian interests, Russian pan-Slavism, and local nationalisms",
+        "suggestedYear": 1914
+      },
+      {
+        "id": "u7-q4",
+        "text": "German unification excluded Austria ('Kleindeutsch' solution). What if Bismarck had pursued a 'Großdeutsch' (Greater German) solution including Austria? Using the map, analyze how this alternative history might have changed European politics.",
+        "hint": "Consider the balance of power and the fate of non-German peoples in the Habsburg Empire",
+        "suggestedYear": 1871
+      }
+    ]
+  },
+  {
+    "id": "unit8",
+    "number": 8,
+    "title": "20th-Century Global Conflicts (1914-1945)",
+    "shortTitle": "World Wars",
+    "yearRange": "1914-1945",
+    "startYear": 1914,
+    "introduction": "The two World Wars transformed Europe from the center of global power to a devastated continent divided between American and Soviet spheres of influence. This unit traces how the failures of the post-WWI settlement led directly to an even more destructive second war.",
+    "events": [
+      {
+        "id": "versailles-1919",
+        "title": "Treaty of Versailles",
+        "year": 1919,
+        "date": "June 28, 1919",
+        "lat": 48.8048,
+        "lng": 2.1204,
+        "type": "treaty",
+        "summary": [
+          "Germany forced to accept 'war guilt' clause",
+          "Lost 13% of territory and all colonies",
+          "Army limited to 100,000; no air force or submarines",
+          "Reparations of 132 billion gold marks",
+          "Created new nations from old empires"
+        ],
+        "question": {
+          "id": "versailles-q",
+          "text": "Keynes called Versailles a 'Carthaginian peace' that would lead to another war. Defenders argued it was actually too lenient. Using the map and your knowledge, evaluate both arguments. Was Versailles too harsh, too lenient, or simply unenforceable?",
+          "hint": "Consider what would have been needed to either reconcile or permanently weaken Germany",
+          "type": "event"
+        }
+      },
+      {
+        "id": "munich-1938",
+        "title": "Munich Agreement",
+        "year": 1938,
+        "date": "September 30, 1938",
+        "lat": 48.1351,
+        "lng": 11.5820,
+        "type": "treaty",
+        "summary": [
+          "Britain and France allowed Hitler to annex Sudetenland",
+          "Czechoslovakia not invited to negotiations",
+          "Chamberlain declared 'peace for our time'",
+          "Hitler took rest of Czechoslovakia within 6 months",
+          "Discredited appeasement as a strategy"
+        ],
+        "question": {
+          "id": "munich-q",
+          "text": "Appeasement is now a dirty word, but in 1938 it had broad support. Put yourself in Chamberlain's position: What information did he have? What were his alternatives? Was appeasement a reasonable policy given what was known at the time, or were the warning signs clear?",
+          "hint": "Consider memory of WWI, military readiness, and what was actually known about Hitler's plans",
+          "type": "event"
+        }
+      },
+      {
+        "id": "dday-1944",
+        "title": "D-Day: Normandy Invasion",
+        "year": 1944,
+        "date": "June 6, 1944",
+        "lat": 49.3415,
+        "lng": -0.8780,
+        "type": "war",
+        "summary": [
+          "Largest amphibious invasion in history",
+          "156,000 Allied troops landed in Normandy",
+          "Opened decisive Western Front",
+          "Combined American, British, Canadian, Free French forces",
+          "Paris liberated by August 25"
+        ],
+        "question": {
+          "id": "dday-q",
+          "text": "By June 1944, the Soviet Union had been fighting Germany largely alone for 3 years and suffered 20+ million casualties. Stalin demanded a 'Second Front' much earlier. Analyze how the timing of D-Day affected post-war power relations between the Western Allies and the Soviet Union.",
+          "hint": "Consider how military contribution affects diplomatic leverage",
+          "type": "event"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "u8-q1",
+        "text": "Compare the maps of 1914 and 1919. Four empires disappeared (German, Austro-Hungarian, Russian, Ottoman). Identify the successor states that replaced them. Then analyze whether creating many small nation-states made Europe more or less stable.",
+        "hint": "Consider military strength, economic viability, and minority populations",
+        "suggestedYear": 1919
+      },
+      {
+        "id": "u8-q2",
+        "text": "The Treaty of Versailles was signed in the same Hall of Mirrors where Germany was proclaimed in 1871. This was deliberate symbolism. Analyze how the use of historical memory and humiliation in peace settlements can undermine their long-term success.",
+        "hint": "Consider how national humiliation fuels future aggression",
+        "suggestedYear": 1919
+      },
+      {
+        "id": "u8-q3",
+        "text": "Looking at the 1939 map, trace Hitler's territorial acquisitions: Rhineland (1936), Austria (1938), Sudetenland (1938), rest of Czechoslovakia (1939). At what point, if any, should Britain and France have gone to war? Justify your answer.",
+        "hint": "Consider military readiness, moral clarity, and alliance commitments at each stage",
+        "suggestedYear": 1939
+      },
+      {
+        "id": "u8-q4",
+        "text": "The Nazi-Soviet Pact (August 1939) shocked the world - fascism and communism were supposed to be mortal enemies. Analyze why Stalin made this deal and whether it was a rational decision from the Soviet perspective.",
+        "hint": "Consider Stalin's view of British/French reliability and Soviet need for time",
+        "suggestedYear": 1939
+      }
+    ]
+  },
+  {
+    "id": "unit9",
+    "number": 9,
+    "title": "Cold War and Contemporary Europe (1945-Present)",
+    "shortTitle": "Cold War",
+    "yearRange": "1945-1991",
+    "startYear": 1945,
+    "introduction": "World War II left Europe divided between American and Soviet spheres. The Iron Curtain that descended across the continent lasted over four decades, until the unexpected collapse of communism in 1989-1991 reunited the continent.",
+    "events": [
+      {
+        "id": "iron-curtain-1946",
+        "title": "Iron Curtain Speech",
+        "year": 1946,
+        "date": "March 5, 1946",
+        "lat": 38.9519,
+        "lng": -92.3341,
+        "type": "political",
+        "summary": [
+          "Churchill spoke at Westminster College, Missouri",
+          "Declared 'iron curtain has descended across the Continent'",
+          "Called for Western unity against Soviet expansion",
+          "Marked public acknowledgment of Cold War",
+          "Stalin called it a 'call to war'"
+        ],
+        "question": {
+          "id": "iron-curtain-q",
+          "text": "Churchill's speech helped crystallize the Cold War division. But was the Cold War inevitable, or could different policies have prevented it? Analyze whether the conflict was primarily due to ideology, security concerns, or misunderstanding.",
+          "hint": "Consider Soviet security needs after invasion, American fear of communism, and missed opportunities for cooperation",
+          "type": "event"
+        }
+      },
+      {
+        "id": "berlin-wall-1961",
+        "title": "Berlin Wall Built",
+        "year": 1961,
+        "date": "August 13, 1961",
+        "lat": 52.5163,
+        "lng": 13.3777,
+        "type": "political",
+        "summary": [
+          "East Germany sealed border overnight",
+          "Stopped mass exodus to West (3.5 million had fled since 1945)",
+          "Families separated for 28 years",
+          "Symbol of communist oppression",
+          "Kennedy: 'Freedom has many difficulties, but we never had to build a wall'"
+        ],
+        "question": {
+          "id": "berlin-wall-q",
+          "text": "The Berlin Wall was an admission of failure - people had to be imprisoned to prevent them from leaving. Yet it also stabilized the Cold War by ending the Berlin crisis. Analyze this paradox: How can something be both a moral catastrophe and a source of stability?",
+          "hint": "Consider how accepting the status quo can prevent war while perpetuating injustice",
+          "type": "event"
+        }
+      },
+      {
+        "id": "fall-wall-1989",
+        "title": "Fall of the Berlin Wall",
+        "year": 1989,
+        "date": "November 9, 1989",
+        "lat": 52.5163,
+        "lng": 13.3777,
+        "type": "revolution",
+        "summary": [
+          "East German government opened border crossings",
+          "Crowds gathered and began dismantling wall",
+          "Sparked revolutions across Eastern Europe",
+          "Germany reunified within one year",
+          "Marked effective end of Cold War"
+        ],
+        "question": {
+          "id": "fall-wall-q",
+          "text": "The fall of the Berlin Wall was unexpected - few predicted communism's collapse. Analyze whether the Cold War ended because of Western pressure (Reagan's buildup, economic competition) or internal failure (communist economic stagnation, loss of legitimacy), or some combination.",
+          "hint": "Consider both external and internal factors",
+          "type": "event"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "u9-q1",
+        "text": "Using the 1945 map, trace the Iron Curtain from 'Stettin in the Baltic to Trieste in the Adriatic' (Churchill's words). What determined which countries fell under Soviet or Western influence? Was it ideology, geography, or military presence?",
+        "hint": "Consider where Soviet troops were in 1945",
+        "suggestedYear": 1945
+      },
+      {
+        "id": "u9-q2",
+        "text": "Yugoslavia and Albania were communist but not Soviet-controlled. Finland was capitalist but neutral. Using the map, analyze what allowed some countries to escape the strict East-West division.",
+        "hint": "Consider how each country gained independence or neutrality",
+        "suggestedYear": 1945
+      },
+      {
+        "id": "u9-q3",
+        "text": "The Cold War division of Europe lasted 45 years - longer than most empires. Analyze why this division was so stable. What factors prevented either side from trying to change the borders by force?",
+        "hint": "Consider nuclear weapons, alliance systems, and the costs of war",
+        "suggestedYear": 1961
+      },
+      {
+        "id": "u9-q4",
+        "text": "Eastern European communism collapsed in 1989 with remarkably little violence (Romania being the exception). Analyze why communist elites largely chose to negotiate rather than fight. What does this reveal about the nature of their power?",
+        "hint": "Consider loss of Soviet backing, economic failure, and loss of ideological conviction",
+        "suggestedYear": 1989
+      }
+    ]
+  }
+]

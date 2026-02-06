@@ -1,0 +1,931 @@
+{
+  "type": "FeatureCollection",
+  "name": "Europe 1715 - End of Louis XIV",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "France",
+        "type": "kingdom",
+        "ruler": "Louis XIV (died Sept 1715)",
+        "capital": "Paris",
+        "description": "Sun King's 72-year reign ended. France exhausted by wars.",
+        "labelLat": 46.5,
+        "labelLng": 2.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.8,
+              43.4
+            ],
+            [
+              -1.1,
+              46.0
+            ],
+            [
+              -2.5,
+              47.5
+            ],
+            [
+              -4.8,
+              48.7
+            ],
+            [
+              -1.2,
+              49.4
+            ],
+            [
+              2.5,
+              51.1
+            ],
+            [
+              4.0,
+              49.8
+            ],
+            [
+              6.0,
+              49.5
+            ],
+            [
+              7.6,
+              47.55
+            ],
+            [
+              6.0,
+              46.25
+            ],
+            [
+              7.0,
+              45.9
+            ],
+            [
+              6.6,
+              44.1
+            ],
+            [
+              7.7,
+              43.75
+            ],
+            [
+              6.2,
+              43.0
+            ],
+            [
+              3.0,
+              42.45
+            ],
+            [
+              -1.8,
+              43.4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Great Britain",
+        "type": "kingdom",
+        "ruler": "George I (Hanover)",
+        "capital": "London",
+        "description": "United 1707. Hanoverian dynasty. Emerging commercial power.",
+        "labelLat": 54.0,
+        "labelLng": -2.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -5.7,
+              50.0
+            ],
+            [
+              -4.2,
+              50.35
+            ],
+            [
+              -2.5,
+              50.6
+            ],
+            [
+              0.0,
+              50.8
+            ],
+            [
+              1.8,
+              51.1
+            ],
+            [
+              1.5,
+              51.4
+            ],
+            [
+              0.5,
+              52.5
+            ],
+            [
+              0.0,
+              53.5
+            ],
+            [
+              -0.7,
+              54.5
+            ],
+            [
+              -2.0,
+              55.8
+            ],
+            [
+              -4.3,
+              55.9
+            ],
+            [
+              -5.0,
+              55.3
+            ],
+            [
+              -5.0,
+              54.0
+            ],
+            [
+              -3.0,
+              53.5
+            ],
+            [
+              -4.5,
+              52.8
+            ],
+            [
+              -5.3,
+              51.9
+            ],
+            [
+              -5.7,
+              50.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Spain",
+        "type": "kingdom",
+        "ruler": "Philip V (Bourbon)",
+        "capital": "Madrid",
+        "description": "Bourbon dynasty after War of Spanish Succession. Lost European possessions.",
+        "labelLat": 40.0,
+        "labelLng": -3.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -9.3,
+              42.95
+            ],
+            [
+              -7.0,
+              43.55
+            ],
+            [
+              -2.0,
+              43.32
+            ],
+            [
+              -1.8,
+              43.4
+            ],
+            [
+              3.0,
+              42.45
+            ],
+            [
+              3.2,
+              41.8
+            ],
+            [
+              1.5,
+              41.1
+            ],
+            [
+              0.5,
+              40.5
+            ],
+            [
+              0.0,
+              39.5
+            ],
+            [
+              -0.5,
+              38.5
+            ],
+            [
+              -1.0,
+              37.5
+            ],
+            [
+              -5.4,
+              36.15
+            ],
+            [
+              -7.4,
+              37.15
+            ],
+            [
+              -8.9,
+              38.4
+            ],
+            [
+              -9.5,
+              38.8
+            ],
+            [
+              -8.9,
+              40.4
+            ],
+            [
+              -8.7,
+              41.9
+            ],
+            [
+              -9.3,
+              42.95
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Portugal",
+        "type": "kingdom",
+        "ruler": "John V (Braganza)",
+        "capital": "Lisbon",
+        "description": "Brazilian gold funding massive building projects.",
+        "labelLat": 39.5,
+        "labelLng": -8.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -9.5,
+              37.0
+            ],
+            [
+              -7.4,
+              37.15
+            ],
+            [
+              -6.2,
+              38.0
+            ],
+            [
+              -7.0,
+              39.5
+            ],
+            [
+              -6.2,
+              41.6
+            ],
+            [
+              -7.6,
+              41.9
+            ],
+            [
+              -8.7,
+              41.9
+            ],
+            [
+              -8.9,
+              40.4
+            ],
+            [
+              -9.5,
+              38.8
+            ],
+            [
+              -9.5,
+              37.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "United Provinces",
+        "type": "republic",
+        "ruler": "States General",
+        "capital": "Amsterdam",
+        "description": "Dutch Golden Age waning. Challenged by Britain.",
+        "labelLat": 52.3,
+        "labelLng": 5.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.4,
+              51.4
+            ],
+            [
+              3.9,
+              51.75
+            ],
+            [
+              4.7,
+              52.95
+            ],
+            [
+              5.5,
+              53.4
+            ],
+            [
+              6.8,
+              53.45
+            ],
+            [
+              7.2,
+              53.25
+            ],
+            [
+              7.0,
+              52.2
+            ],
+            [
+              5.8,
+              51.15
+            ],
+            [
+              3.4,
+              51.4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Austrian Netherlands",
+        "type": "principality",
+        "ruler": "Charles VI (Habsburg)",
+        "capital": "Brussels",
+        "description": "Transferred from Spain to Austria at Utrecht.",
+        "labelLat": 50.8,
+        "labelLng": 4.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.5,
+              51.1
+            ],
+            [
+              3.4,
+              51.4
+            ],
+            [
+              5.8,
+              51.15
+            ],
+            [
+              6.1,
+              50.1
+            ],
+            [
+              6.0,
+              49.5
+            ],
+            [
+              4.0,
+              49.8
+            ],
+            [
+              2.5,
+              51.1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Habsburg Monarchy",
+        "type": "empire",
+        "ruler": "Charles VI (Habsburg)",
+        "capital": "Vienna",
+        "description": "Austria, Bohemia, Hungary, now also former Spanish Italy.",
+        "labelLat": 47.5,
+        "labelLng": 15.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              47.28
+            ],
+            [
+              12.0,
+              47.5
+            ],
+            [
+              15.0,
+              49.0
+            ],
+            [
+              22.5,
+              49.0
+            ],
+            [
+              26.2,
+              48.3
+            ],
+            [
+              26.5,
+              46.5
+            ],
+            [
+              19.0,
+              45.0
+            ],
+            [
+              16.5,
+              45.5
+            ],
+            [
+              13.8,
+              45.5
+            ],
+            [
+              12.5,
+              46.7
+            ],
+            [
+              10.4,
+              47.0
+            ],
+            [
+              9.5,
+              47.28
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Prussia",
+        "type": "kingdom",
+        "ruler": "Frederick William I",
+        "capital": "Berlin",
+        "description": "Kingdom since 1701. Building powerful army.",
+        "labelLat": 52.5,
+        "labelLng": 14.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.0,
+              51.0
+            ],
+            [
+              15.0,
+              51.0
+            ],
+            [
+              15.0,
+              49.0
+            ],
+            [
+              19.4,
+              54.4
+            ],
+            [
+              14.2,
+              53.9
+            ],
+            [
+              12.0,
+              51.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Holy Roman Empire",
+        "type": "confederation",
+        "ruler": "Charles VI (Emperor)",
+        "capital": "Vienna",
+        "description": "Loose German confederation. Austria presiding.",
+        "labelLat": 50.0,
+        "labelLng": 10.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.0,
+              49.5
+            ],
+            [
+              7.6,
+              47.55
+            ],
+            [
+              9.5,
+              47.28
+            ],
+            [
+              10.4,
+              47.0
+            ],
+            [
+              12.5,
+              46.7
+            ],
+            [
+              12.0,
+              47.5
+            ],
+            [
+              12.0,
+              51.0
+            ],
+            [
+              14.2,
+              53.9
+            ],
+            [
+              9.5,
+              54.8
+            ],
+            [
+              7.2,
+              53.25
+            ],
+            [
+              6.8,
+              51.8
+            ],
+            [
+              6.0,
+              49.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sweden",
+        "type": "kingdom",
+        "ruler": "Charles XII (died 1718)",
+        "capital": "Stockholm",
+        "description": "Great Northern War ending Swedish Baltic empire.",
+        "labelLat": 62.0,
+        "labelLng": 16.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.0,
+              56.0
+            ],
+            [
+              14.5,
+              56.0
+            ],
+            [
+              19.0,
+              57.9
+            ],
+            [
+              21.0,
+              59.1
+            ],
+            [
+              21.0,
+              65.0
+            ],
+            [
+              24.0,
+              68.65
+            ],
+            [
+              18.3,
+              68.35
+            ],
+            [
+              12.0,
+              65.0
+            ],
+            [
+              11.7,
+              59.0
+            ],
+            [
+              11.0,
+              56.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Russia",
+        "type": "empire",
+        "ruler": "Peter I (the Great)",
+        "capital": "St. Petersburg",
+        "description": "Revolutionizing Russia. Defeating Sweden for Baltic.",
+        "labelLat": 58.0,
+        "labelLng": 40.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.0,
+              59.1
+            ],
+            [
+              28.0,
+              59.5
+            ],
+            [
+              30.0,
+              52.0
+            ],
+            [
+              50.0,
+              52.0
+            ],
+            [
+              60.0,
+              68.0
+            ],
+            [
+              30.0,
+              70.0
+            ],
+            [
+              24.0,
+              68.65
+            ],
+            [
+              21.0,
+              65.0
+            ],
+            [
+              21.0,
+              59.1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Poland-Lithuania",
+        "type": "republic",
+        "ruler": "Augustus II (also Elector of Saxony)",
+        "capital": "Warsaw",
+        "description": "Weakening elective monarchy.",
+        "labelLat": 52.0,
+        "labelLng": 20.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.2,
+              53.9
+            ],
+            [
+              15.0,
+              51.0
+            ],
+            [
+              15.0,
+              49.0
+            ],
+            [
+              22.5,
+              49.0
+            ],
+            [
+              26.2,
+              48.3
+            ],
+            [
+              30.0,
+              52.0
+            ],
+            [
+              28.0,
+              59.5
+            ],
+            [
+              21.0,
+              59.1
+            ],
+            [
+              19.4,
+              54.4
+            ],
+            [
+              14.2,
+              53.9
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ottoman Empire",
+        "type": "empire",
+        "ruler": "Ahmed III",
+        "capital": "Constantinople",
+        "description": "Tulip Era. Still controlled Balkans.",
+        "labelLat": 41.0,
+        "labelLng": 28.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.5,
+              45.5
+            ],
+            [
+              19.0,
+              45.0
+            ],
+            [
+              26.5,
+              46.5
+            ],
+            [
+              29.0,
+              41.0
+            ],
+            [
+              36.0,
+              42.0
+            ],
+            [
+              42.0,
+              42.0
+            ],
+            [
+              44.0,
+              37.0
+            ],
+            [
+              28.0,
+              36.5
+            ],
+            [
+              20.0,
+              37.0
+            ],
+            [
+              16.5,
+              45.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Switzerland",
+        "type": "confederation",
+        "ruler": "Federal Diet",
+        "capital": "Bern",
+        "description": "Neutral confederation.",
+        "labelLat": 46.8,
+        "labelLng": 8.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.0,
+              46.25
+            ],
+            [
+              6.85,
+              47.45
+            ],
+            [
+              7.6,
+              47.55
+            ],
+            [
+              9.5,
+              47.28
+            ],
+            [
+              10.4,
+              47.0
+            ],
+            [
+              10.0,
+              46.5
+            ],
+            [
+              9.0,
+              45.85
+            ],
+            [
+              7.0,
+              45.9
+            ],
+            [
+              6.0,
+              46.25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Savoy-Sardinia",
+        "type": "kingdom",
+        "ruler": "Victor Amadeus II",
+        "capital": "Turin",
+        "description": "Gained Sicily (later exchanged for Sardinia).",
+        "labelLat": 44.5,
+        "labelLng": 7.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.0,
+              44.5
+            ],
+            [
+              6.6,
+              44.1
+            ],
+            [
+              7.0,
+              45.9
+            ],
+            [
+              6.0,
+              46.25
+            ],
+            [
+              6.0,
+              44.5
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
